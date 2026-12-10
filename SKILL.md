@@ -1,9 +1,9 @@
 ---
-name: offline-formal-ste-news-editor
+name: offline-ste-news-editor
 description: Edit and write formal news stories offline using Simplified Technical English (STE) paired with strict beat terminology across business, court reporting, politics, and sports. Use when editing, sub-editing, or drafting formal news copy, headlines, or beat reports that require clarity, international news style principles, mandatory headlines, zero hallucinations, and zero context importation.
 ---
 
-# offline-formal-ste-news-editor
+# offline-ste-news-editor
 
 ## Summary
 
